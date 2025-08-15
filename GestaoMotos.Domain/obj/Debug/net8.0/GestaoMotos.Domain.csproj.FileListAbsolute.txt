@@ -1,0 +1,11 @@
+/home/ubuntu/GestaoMotos/GestaoMotos.Domain/bin/Debug/net8.0/GestaoMotos.Domain.deps.json
+/home/ubuntu/GestaoMotos/GestaoMotos.Domain/bin/Debug/net8.0/GestaoMotos.Domain.dll
+/home/ubuntu/GestaoMotos/GestaoMotos.Domain/bin/Debug/net8.0/GestaoMotos.Domain.pdb
+/home/ubuntu/GestaoMotos/GestaoMotos.Domain/obj/Debug/net8.0/GestaoMotos.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/ubuntu/GestaoMotos/GestaoMotos.Domain/obj/Debug/net8.0/GestaoMotos.Domain.AssemblyInfoInputs.cache
+/home/ubuntu/GestaoMotos/GestaoMotos.Domain/obj/Debug/net8.0/GestaoMotos.Domain.AssemblyInfo.cs
+/home/ubuntu/GestaoMotos/GestaoMotos.Domain/obj/Debug/net8.0/GestaoMotos.Domain.csproj.CoreCompileInputs.cache
+/home/ubuntu/GestaoMotos/GestaoMotos.Domain/obj/Debug/net8.0/GestaoMotos.Domain.dll
+/home/ubuntu/GestaoMotos/GestaoMotos.Domain/obj/Debug/net8.0/refint/GestaoMotos.Domain.dll
+/home/ubuntu/GestaoMotos/GestaoMotos.Domain/obj/Debug/net8.0/GestaoMotos.Domain.pdb
+/home/ubuntu/GestaoMotos/GestaoMotos.Domain/obj/Debug/net8.0/ref/GestaoMotos.Domain.dll

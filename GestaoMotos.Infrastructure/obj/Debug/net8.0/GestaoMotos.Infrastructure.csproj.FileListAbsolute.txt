@@ -1,0 +1,17 @@
+/home/ubuntu/GestaoMotos/GestaoMotos.Infrastructure/bin/Debug/net8.0/GestaoMotos.Infrastructure.deps.json
+/home/ubuntu/GestaoMotos/GestaoMotos.Infrastructure/bin/Debug/net8.0/GestaoMotos.Infrastructure.runtimeconfig.json
+/home/ubuntu/GestaoMotos/GestaoMotos.Infrastructure/bin/Debug/net8.0/GestaoMotos.Infrastructure.dll
+/home/ubuntu/GestaoMotos/GestaoMotos.Infrastructure/bin/Debug/net8.0/GestaoMotos.Infrastructure.pdb
+/home/ubuntu/GestaoMotos/GestaoMotos.Infrastructure/bin/Debug/net8.0/GestaoMotos.Domain.dll
+/home/ubuntu/GestaoMotos/GestaoMotos.Infrastructure/bin/Debug/net8.0/GestaoMotos.Domain.pdb
+/home/ubuntu/GestaoMotos/GestaoMotos.Infrastructure/obj/Debug/net8.0/GestaoMotos.Infrastructure.csproj.AssemblyReference.cache
+/home/ubuntu/GestaoMotos/GestaoMotos.Infrastructure/obj/Debug/net8.0/GestaoMotos.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/ubuntu/GestaoMotos/GestaoMotos.Infrastructure/obj/Debug/net8.0/GestaoMotos.Infrastructure.AssemblyInfoInputs.cache
+/home/ubuntu/GestaoMotos/GestaoMotos.Infrastructure/obj/Debug/net8.0/GestaoMotos.Infrastructure.AssemblyInfo.cs
+/home/ubuntu/GestaoMotos/GestaoMotos.Infrastructure/obj/Debug/net8.0/GestaoMotos.Infrastructure.csproj.CoreCompileInputs.cache
+/home/ubuntu/GestaoMotos/GestaoMotos.Infrastructure/obj/Debug/net8.0/GestaoMo.2F24ED38.Up2Date
+/home/ubuntu/GestaoMotos/GestaoMotos.Infrastructure/obj/Debug/net8.0/GestaoMotos.Infrastructure.dll
+/home/ubuntu/GestaoMotos/GestaoMotos.Infrastructure/obj/Debug/net8.0/refint/GestaoMotos.Infrastructure.dll
+/home/ubuntu/GestaoMotos/GestaoMotos.Infrastructure/obj/Debug/net8.0/GestaoMotos.Infrastructure.pdb
+/home/ubuntu/GestaoMotos/GestaoMotos.Infrastructure/obj/Debug/net8.0/GestaoMotos.Infrastructure.genruntimeconfig.cache
+/home/ubuntu/GestaoMotos/GestaoMotos.Infrastructure/obj/Debug/net8.0/ref/GestaoMotos.Infrastructure.dll
